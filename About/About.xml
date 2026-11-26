@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>Vanilla Music Begone</name>
+	<packageId>zzz.removevanillamusic</packageId>
+	<author>MiMo</author>
+		<url>https://steamcommunity.com/sharedfiles/filedetails/?id=3775222961</url>
+<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>Silences vanilla music by swapping the audio clip on SongDefs at runtime. Adds a settings menu with four toggles: base game music, DLC music, event music, and menu/credits music. By default all of them are on except event music, so Anomaly/Odyssey event cues still play. Songs are never deleted, so event sequences keep working. Turn off the menu/credits toggle if another music mod should provide the main menu song.</description>
+</ModMetaData>
