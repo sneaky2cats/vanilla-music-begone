@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using HarmonyLib;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -21,6 +22,7 @@ namespace VanillaMusicBegone
         {
             Instance = this;
             Settings = GetSettings<VanillaMusicBegoneSettings>();
+            new Harmony("zzz.removevanillamusic").PatchAll();
 
             // SongDef.clip is resolved by SongDef.ResolveReferences through LongEventHandler.
             // Defer once so our Apply runs after those queued resolves.
@@ -61,6 +63,12 @@ namespace VanillaMusicBegone
             listing.CheckboxLabeled("Silence menu and credits music", ref Settings.silenceMenuAndCredits,
                 "Main menu and end-credits songs. Turn off if another music mod should provide the menu song.");
             changed |= before != Settings.silenceMenuAndCredits;
+
+            listing.Gap();
+            before = Settings.tensionForEveryThreat;
+            listing.CheckboxLabeled("Play tension songs in every threat", ref Settings.tensionForEveryThreat,
+                "Use tension music whenever RimWorld detects an active hostile threat, including small raids and mad animals. Does not change the storyteller danger rating. Dormant or disabled threats do not count.");
+            changed |= before != Settings.tensionForEveryThreat;
 
             listing.End();
 

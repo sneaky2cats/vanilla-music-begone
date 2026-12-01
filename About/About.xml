@@ -3,10 +3,20 @@
 	<name>Vanilla Music Begone</name>
 	<packageId>zzz.removevanillamusic</packageId>
 	<author>MiMo</author>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter><li>brrainz.harmony</li></loadAfter>
 		<url>https://steamcommunity.com/sharedfiles/filedetails/?id=3775222961</url>
 <supportedVersions>
 		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>Silences vanilla music by swapping the audio clip on SongDefs at runtime. Adds a settings menu with four toggles: base game music, DLC music, event music, and menu/credits music. By default all of them are on except event music, so Anomaly/Odyssey event cues still play. Songs are never deleted, so event sequences keep working. Turn off the menu/credits toggle if another music mod should provide the main menu song.</description>
+	<description>Silences vanilla music by swapping the audio clip on SongDefs at runtime. Settings control base game music, DLC music, event music, and menu/credits music. By default all silencing options are on except event music, so Anomaly/Odyssey event cues still play. Songs are never deleted, so event sequences keep working. Turn off the menu/credits toggle if another music mod should provide the main menu song.
+
+Play tension songs in every threat: enabled by default, this option also triggers tension music for small active threats such as minor raids and mad animals. It changes only the music trigger, leaving the storyteller danger rating unchanged. Requires Harmony.</description>
 </ModMetaData>

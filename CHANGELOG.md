@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 - 2026-12-01
+
+- Added “Play tension songs in every threat” (on by default). Active hostile threats, including small raids and mad animals, now enable danger music without changing the storyteller danger rating.
+- Uses RimWorld's active-threat checks and refreshes at most once per 60 game ticks. Normal danger music and the debug override remain effective when the option is off.
+- Added Harmony as a required dependency. The patch is included in the existing VanillaMusicBegone DLL.
+- Excluded intermediate build files and debug symbols from version control and deployment; the runtime DLL and source remain included.
+
 ## 1.2.1 - 2026-11-26
 
 - Fixed a startup error on the main menu: the mod no longer calls `Find.MusicManagerPlay` unless a `Root_Play` session is active.
