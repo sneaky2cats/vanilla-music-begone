@@ -24,28 +24,28 @@ namespace VanillaMusicBegone
         {
             Listing_Standard listing = new Listing_Standard();
             listing.Begin(inRect);
-            listing.Label("Choose which music RimWorld skips.");
+            listing.Label("Choose which music to disable.");
             listing.Gap();
 
             bool changed = false;
 
             bool before = Settings.silenceBaseGame;
-            listing.CheckboxLabeled("Skip base game music", ref Settings.silenceBaseGame,
+            listing.CheckboxLabeled("Disable base game music", ref Settings.silenceBaseGame,
                 "Random-pool songs from the base game.");
             changed |= before != Settings.silenceBaseGame;
 
             before = Settings.silenceDlc;
-            listing.CheckboxLabeled("Skip DLC music", ref Settings.silenceDlc,
+            listing.CheckboxLabeled("Disable DLC music", ref Settings.silenceDlc,
                 "Random-pool songs from Royalty, Ideology, Biotech, Anomaly and Odyssey.");
             changed |= before != Settings.silenceDlc;
 
             before = Settings.silenceEventMusic;
-            listing.CheckboxLabeled("Skip event music", ref Settings.silenceEventMusic,
+            listing.CheckboxLabeled("Disable event music", ref Settings.silenceEventMusic,
                 "Anomaly and Odyssey songs played by event/cue sequences.");
             changed |= before != Settings.silenceEventMusic;
 
             before = Settings.silenceMenuAndCredits;
-            listing.CheckboxLabeled("Skip menu and credits music", ref Settings.silenceMenuAndCredits,
+            listing.CheckboxLabeled("Disable menu and credits music", ref Settings.silenceMenuAndCredits,
                 "Main menu and end-credits songs. Turn off if another music mod should provide the menu song.");
             changed |= before != Settings.silenceMenuAndCredits;
 

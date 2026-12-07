@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1 - 2026-12-07
+
+- Rename the four music settings from “Skip” to “Disable”.
+
 ## 1.4.0 - 2026-12-07
 
 - Skip selected Core and DLC tracks during song selection, including Anomaly and Odyssey event sequences when the event setting is enabled.
