@@ -16,7 +16,7 @@
 		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>Silences vanilla music by swapping the audio clip on SongDefs at runtime. Settings control base game music, DLC music, event music, and menu/credits music. By default all silencing options are on except event music, so Anomaly/Odyssey event cues still play. Songs are never deleted, so event sequences keep working. Turn off the menu/credits toggle if another music mod should provide the main menu song.
+	<description>Skips selected vanilla songs during playback. Settings control base game music, DLC music, event music, and menu/credits music. Event music is allowed by default. Turn off the menu/credits toggle to allow the main menu song or credits music.
 
 Play tension songs in every threat: enabled by default, this option also triggers tension music for small active threats such as minor raids and mad animals. It changes only the music trigger, leaving the storyteller danger rating unchanged. Requires Harmony.</description>
 </ModMetaData>

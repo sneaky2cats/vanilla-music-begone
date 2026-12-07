@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 - 2026-12-07
+
+- Skip selected Core and DLC tracks during song selection, including Anomaly and Odyssey event sequences when the event setting is enabled.
+- Skip menu and credits playback directly and remove the shared silent OGG.
+- Rename the music toggles to “Skip” while keeping their saved values and defaults.
+
 ## 1.3.0 - 2026-12-01
 
 - Added “Play tension songs in every threat” (on by default). Active hostile threats, including small raids and mad animals, now enable danger music without changing the storyteller danger rating.
